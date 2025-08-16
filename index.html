@@ -1,0 +1,153 @@
+"use client";
+import { useState } from "react";
+
+export default function JDacademyWebsite() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-800">
+      {/* Navbar */}
+      <header className="bg-white shadow-md fixed w-full z-20 top-0 left-0">
+        <div className="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+          <h1 className="text-2xl font-bold text-blue-600">JD Academy</h1>
+          <nav className="hidden md:flex gap-6">
+            <a href="#about" className="hover:text-blue-500">About</a>
+            <a href="#academics" className="hover:text-blue-500">Academics</a>
+            <a href="#facilities" className="hover:text-blue-500">Facilities</a>
+            <a href="#ai" className="hover:text-blue-500">AI in Education</a>
+            <a href="#admissions" className="hover:text-blue-500">Admissions</a>
+            <a href="#donate" className="hover:text-blue-500">Donate</a>
+            <a href="#contact" className="hover:text-blue-500">Contact</a>
+          </nav>
+          <button
+            className="md:hidden p-2 text-gray-600"
+            onClick={() => setMenuOpen(!menuOpen)}
+          >
+            ☰
+          </button>
+        </div>
+        {menuOpen && (
+          <div className="md:hidden bg-white px-4 py-2 shadow">
+            <a href="#about" className="block py-2">About</a>
+            <a href="#academics" className="block py-2">Academics</a>
+            <a href="#facilities" className="block py-2">Facilities</a>
+            <a href="#ai" className="block py-2">AI in Education</a>
+            <a href="#admissions" className="block py-2">Admissions</a>
+            <a href="#donate" className="block py-2">Donate</a>
+            <a href="#contact" className="block py-2">Contact</a>
+          </div>
+        )}
+      </header>
+
+      {/* Hero Section */}
+      <section className="relative bg-blue-600 text-white text-center py-32 px-6">
+        <h2 className="text-4xl md:text-5xl font-bold mb-6">Welcome to JD Academy</h2>
+        <p className="max-w-2xl mx-auto text-lg mb-6">
+          Empowering underprivileged children in rural India with world-class education, 
+          AI-powered learning, and pathways to Sainik & Military Schools.
+        </p>
+        <a
+          href="#donate"
+          className="px-6 py-3 bg-white text-blue-600 font-semibold rounded shadow hover:bg-gray-100"
+        >
+          Support Our Mission
+        </a>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="py-20 px-6 max-w-6xl mx-auto">
+        <h3 className="text-3xl font-bold text-center mb-8">About JD Academy</h3>
+        <p className="text-lg text-center leading-relaxed">
+          JD Academy is dedicated to transforming the lives of rural children by providing
+          top-quality education, hostel and mess facilities, and holistic development.
+          Our vision is to nurture future leaders through discipline, academics, and values.
+        </p>
+      </section>
+
+      {/* Academics */}
+      <section id="academics" className="py-20 px-6 bg-gray-100">
+        <h3 className="text-3xl font-bold text-center mb-8">Academics</h3>
+        <ul className="max-w-4xl mx-auto list-disc pl-6 text-lg space-y-3">
+          <li>Comprehensive curriculum with focus on academics, sports, and values</li>
+          <li>AI-driven personalized learning paths</li>
+          <li>Special preparation programs for Sainik & Military Schools</li>
+        </ul>
+      </section>
+
+      {/* Facilities */}
+      <section id="facilities" className="py-20 px-6">
+        <h3 className="text-3xl font-bold text-center mb-8">Facilities</h3>
+        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto text-lg">
+          <div className="p-6 shadow bg-white rounded">🏫 Modern Classrooms & Digital Labs</div>
+          <div className="p-6 shadow bg-white rounded">📚 Library & AI Learning Tools</div>
+          <div className="p-6 shadow bg-white rounded">🏃 Sports & Extracurriculars</div>
+          <div className="p-6 shadow bg-white rounded">🏡 Hostel & Mess Facilities</div>
+        </div>
+      </section>
+
+      {/* AI in Education */}
+      <section id="ai" className="py-20 px-6 bg-gray-100">
+        <h3 className="text-3xl font-bold text-center mb-8">AI in Education</h3>
+        <p className="text-lg text-center mb-6">
+          At JD Academy, we harness the power of AI to make learning engaging and accessible.
+        </p>
+        <ul className="max-w-4xl mx-auto list-disc pl-6 text-lg space-y-3">
+          <li>AI Chatbots for instant student support</li>
+          <li>Voice Assistants for interactive lessons</li>
+          <li>Workflow automation for teachers & staff</li>
+          <li>AI-driven assessments to track student progress</li>
+        </ul>
+      </section>
+
+      {/* Admissions */}
+      <section id="admissions" className="py-20 px-6">
+        <h3 className="text-3xl font-bold text-center mb-8">Admissions</h3>
+        <p className="text-lg text-center mb-6">
+          Admission is open for underprivileged children across rural India.
+          Download forms and apply online.
+        </p>
+        <div className="flex justify-center">
+          <a
+            href="#"
+            className="px-6 py-3 bg-blue-600 text-white font-semibold rounded shadow hover:bg-blue-700"
+          >
+            Apply Now
+          </a>
+        </div>
+      </section>
+
+      {/* Donate */}
+      <section id="donate" className="py-20 px-6 bg-gray-100 text-center">
+        <h3 className="text-3xl font-bold mb-8">Support JD Academy</h3>
+        <p className="text-lg mb-6">
+          Your contributions help us provide free education, hostel, meals, and AI-powered
+          tools to rural children.
+        </p>
+        <a
+          href="#"
+          className="px-6 py-3 bg-green-600 text-white font-semibold rounded shadow hover:bg-green-700"
+        >
+          Donate Now
+        </a>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-20 px-6">
+        <h3 className="text-3xl font-bold text-center mb-8">Contact Us</h3>
+        <p className="text-lg text-center mb-6">
+          Reach out for inquiries, partnerships, or support.
+        </p>
+        <div className="text-center space-y-2">
+          <p>📍 Rural Campus, India</p>
+          <p>📧 contact@jdacademy.org</p>
+          <p>📞 +91-80031-62829</p>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-blue-600 text-white text-center py-6">
+        <p>© {new Date().getFullYear()} JD Academy. All rights reserved.</p>
+      </footer>
+    </div>
+  );
+}
